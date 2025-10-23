@@ -26,6 +26,9 @@
 ## Agent-Specific Instructions
 - Think through tasks in English but communicate all outputs in Japanese to match stakeholder expectations.
 - Write every in-code comment and log message in Japanese, keeping phrasing consistent with the surrounding UI text.
+- After modifying any code, run the relevant test suites and confirm they pass before opening a pull request.
+- Follow t-wada’s TDD workflow when implementing changes: write a failing test first, make the minimal fix, and refactor while keeping tests green.
+- After editing code, execute `npm run lint` and iterate until it passes to maintain consistent formatting and static analysis hygiene.
 
 ## Commit & Pull Request Guidelines
 - Follow the existing history’s concise present-tense style (`Initial commit from Create Next App`). Prefix the summary with an optional scope when helpful (e.g., `app: add hero section`).
